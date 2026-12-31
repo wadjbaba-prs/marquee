@@ -21,7 +21,7 @@ To update, run a newer setup. Your library, history and settings stay. To remove
 
 To use it without installing, get [Marquee-Portable.zip](https://github.com/wadjbaba-prs/marquee/releases/latest/download/Marquee-Portable.zip) and extract it. It keeps everything in its own folder.
 
-It is made for 64-bit Windows 11 and has been tested there. It should also run on Windows 10 with .NET Framework 4.8, but nobody has tried that yet.
+**Tested so far** on 64-bit Windows 11 with a preview of VLC 4. It is written to work with the current VLC 3 as well, and should also run on Windows 10 with .NET Framework 4.8, but neither has been tried yet. If something doesn't work there, please [say so](https://github.com/wadjbaba-prs/marquee/issues).
 
 ![The Movies page with a grid of posters](images/movies.png)
 
@@ -29,7 +29,7 @@ It is made for 64-bit Windows 11 and has been tested there. It should also run o
 
 - **Keeps your library up to date.** New files appear on their own, and an unplugged drive keeps its titles until it comes back.
 - **Skips intros, recaps and credits.** A button appears when there is something to skip, or it happens by itself if you prefer.
-- **Shows a picture of each moment** when you rest the mouse on the progress bar. This needs VLC 4.
+- **Shows a picture of each moment** when you rest the mouse on the progress bar. This needs VLC 4, which is still in development.
 - **Plays while you do something else**, in a small window that stays on top.
 - **Finds subtitles** on OpenSubtitles.com, and searches the dialogue for words you remember.
 - **Names the song that's playing.**
